@@ -1,0 +1,75 @@
+STATIC CODE ANALYSIS (SCA) – ESLINT
+Student: Udawaththa Dissanayakage Gayantha Chamith Madhubhashana
+Student ID: ST92132
+Date: 2026-12-30T23:18:49Z
+Project: /Users/gayanthachamith/Desktop/evaluation-task-source
+
+ESLint executable not found in node_modules. Attempting npm install using the project's package.json/package-lock.json...
+
+
+added 212 packages, and audited 213 packages in 3s
+
+40 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (1 low, 1 moderate, 7 high, 1 critical)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+ESLint version: v10.17.0
+Command: node_modules/.bin/eslint --config .eslint.assignment.config.mjs src --format stylish
+----- FINDINGS / OUTPUT -----
+
+/Users/gayanthachamith/Desktop/evaluation-task-source/src/components/AppHeader.vue
+  2:1   warning  Expected indentation of 2 spaces but found 0 spaces  vue/html-indent
+  2:14  warning  Unexpected spaces found around equal signs           vue/no-spaces-around-equal-signs-in-attribute
+  3:1   warning  Expected indentation of 4 spaces but found 0 spaces  vue/html-indent
+  4:1   warning  Expected indentation of 4 spaces but found 0 spaces  vue/html-indent
+  5:1   warning  Expected indentation of 2 spaces but found 0 spaces  vue/html-indent
+
+/Users/gayanthachamith/Desktop/evaluation-task-source/src/components/LeaderboardTable.vue
+  14:44  warning  ':key' should be on a new line                   vue/max-attributes-per-line
+  34:3   warning  Prop 'users' requires a default value to be set  vue/require-default-prop
+
+/Users/gayanthachamith/Desktop/evaluation-task-source/src/components/SearchBar.vue
+  2:17   warning  Unexpected spaces found around equal signs              vue/no-spaces-around-equal-signs-in-attribute
+  3:1    warning  Expected indentation of 4 spaces but found 2 spaces     vue/html-indent
+  3:16   warning  Unexpected spaces found around equal signs              vue/no-spaces-around-equal-signs-in-attribute
+  3:31   warning  '@input' should be on a new line                        vue/max-attributes-per-line
+  3:37   warning  Unexpected spaces found around equal signs              vue/no-spaces-around-equal-signs-in-attribute
+  3:89   warning  'type' should be on a new line                          vue/max-attributes-per-line
+  3:89   warning  Attribute "type" should go before "@input"              vue/attributes-order
+  3:93   warning  Unexpected spaces found around equal signs              vue/no-spaces-around-equal-signs-in-attribute
+  3:103  warning  'placeholder' should be on a new line                   vue/max-attributes-per-line
+  3:103  warning  Attribute "placeholder" should go before "@input"       vue/attributes-order
+  3:114  warning  Unexpected spaces found around equal signs              vue/no-spaces-around-equal-signs-in-attribute
+  3:153  warning  'class' should be on a new line                         vue/max-attributes-per-line
+  3:153  warning  Attribute "class" should go before "@input"             vue/attributes-order
+  3:158  warning  Unexpected spaces found around equal signs              vue/no-spaces-around-equal-signs-in-attribute
+  3:174  warning  Disallow self-closing on HTML void elements (<input/>)  vue/html-self-closing
+  3:174  warning  Expected a space before '/>', but not found             vue/html-closing-bracket-spacing
+
+/Users/gayanthachamith/Desktop/evaluation-task-source/src/components/TopThree.vue
+   3:44  error    Parsing error: missing-whitespace-between-attributes  vue/no-parsing-error
+   3:44  warning  ':key' should be on a new line                        vue/max-attributes-per-line
+   3:67  warning  'class' should be on a new line                       vue/max-attributes-per-line
+   3:83  error    Parsing error: missing-whitespace-between-attributes  vue/no-parsing-error
+   3:83  warning  ':class' should be on a new line                      vue/max-attributes-per-line
+   5:1   warning  Expected indentation of 8 spaces but found 6 spaces   vue/html-indent
+  13:25  warning  Expected 1 space before '}}', but not found           vue/mustache-interpolation-spacing
+  14:29  warning  Expected 1 space before '}}', but not found           vue/mustache-interpolation-spacing
+  15:24  warning  Expected 1 space before '}}', but not found           vue/mustache-interpolation-spacing
+  22:3   warning  Prop 'players' requires a default value to be set     vue/require-default-prop
+
+/Users/gayanthachamith/Desktop/evaluation-task-source/src/views/HomeView.vue
+  2:20  warning  Expected 1 line break after opening tag (`<div>`), but 2 line breaks found     vue/multiline-html-element-content-newline
+  7:27  warning  Expected 1 line break after opening tag (`<div>`), but no line breaks found    vue/singleline-html-element-content-newline
+  7:45  warning  Expected 1 line break before closing tag (`</div>`), but no line breaks found  vue/singleline-html-element-content-newline
+
+✖ 36 problems (2 errors, 34 warnings)
+  0 errors and 27 warnings potentially fixable with the `--fix` option.
+
+
+ESLint process exit code: 1 (a non-zero code may mean lint findings; inspect the output above)
